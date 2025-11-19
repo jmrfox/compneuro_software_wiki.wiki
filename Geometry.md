@@ -11,3 +11,4 @@ Tools related to geometry are organized into general or data-specific categories
 # SWC
 * [[neuTube]] is open source software for reconstructing neurons from fluorescence microscope images.
 * [[Vaa3D]] also has tools specifically for SWC.
+* [[swctools]] utilities for SWC file I/O and manipulation in Python.

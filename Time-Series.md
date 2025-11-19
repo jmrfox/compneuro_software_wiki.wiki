@@ -5,3 +5,4 @@ Time-series analysis includes LFP, EEG/MEG, intracellular, and multi-unit signal
 - [[EEGLAB]] — MATLAB toolbox for EEG analysis
 - [[FieldTrip]] — MATLAB toolbox for MEG/EEG analysis
 - [[Brainstorm]] — MATLAB/GUI toolbox for MEG/EEG and source modeling
+- [[pynapple]] — neurophysiology time-series analysis
