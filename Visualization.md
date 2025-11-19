@@ -5,3 +5,4 @@ Visualization tools for images, volumes, meshes, and connectomics.
 - [[Neuroglancer]] — web-based viewer for large volumes/segmentations
 - [[f3d]] — lightweight 3D viewer
 - [[MeshLab]] — mesh editing and visualization
+- [[brainrender]] — neuroanatomical data visualization in atlas space

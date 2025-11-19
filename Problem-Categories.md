@@ -14,3 +14,8 @@ This is a list of problem categories in computational neuroscience.
   * [[HPC and Parallelization]]
   * [[Statistical Modeling and Optimization]]
   * [[Vision Modeling]]
+  * [[Connectomics and Volume Tools]]
+  * [[Behavior and Pose Tracking]]
+  * [[Data Management and Sharing]]
+  * [[Pipelines and Workflow]]
+  * [[Morphology Analysis]]
