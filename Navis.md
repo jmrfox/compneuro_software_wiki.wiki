@@ -7,6 +7,18 @@
 ## Overview
 Python tools for working with neuron skeletons (FlyWire, CATMAID) and morphology/graph analysis.
 
+## Typical use-cases
+- Load, manipulate, and analyze neuron skeletons
+- Graph operations, path queries, and plotting
+- Interfacing with CATMAID/FlyWire data sources
+
+## Data types / Formats
+- Skeletons (SWC-like), graph representations; connectors to remote datasets
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux
+- Interfaces: Python API; visualization helpers
+
 ## Links
 - Source: https://github.com/navis-org/navis
 

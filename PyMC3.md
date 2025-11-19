@@ -7,6 +7,17 @@
 ## Overview
 Probabilistic programming in Python with MCMC and variational inference.
 
+## Typical use-cases
+- Bayesian regression/GLMs, hierarchical models, time-series/state-space models
+- Inference via NUTS/HMC and ADVI; posterior predictive checks
+
+## Data types / Formats
+- NumPy/pandas inputs; ArviZ `InferenceData` for diagnostics/plots
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux
+- Interfaces: Python API (Aesara/PyTensor backend)
+
 ## Links
 - Website/Docs: https://www.pymc.io/
 - Source: https://github.com/pymc-devs/pymc

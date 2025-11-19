@@ -7,6 +7,17 @@
 ## Overview
 Python toolbox for derivative-free, black-box optimization.
 
+## Typical use-cases
+- Optimize non-differentiable objectives; evolutionary and heuristic algorithms
+- Parameter search in simulation pipelines and experimental design
+
+## Data types / Formats
+- Python objective functions; supports continuous and discrete parameter spaces
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux
+- Interfaces: Python API; benchmarking utilities
+
 ## Links
 - Website: https://facebookresearch.github.io/nevergrad/
 - Source: https://github.com/facebookresearch/nevergrad

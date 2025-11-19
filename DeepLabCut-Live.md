@@ -7,6 +7,17 @@
 ## Overview
 Real-time, low-latency posture tracking using deployed DeepLabCut models.
 
+## Typical use-cases
+- Closed-loop experiments with real-time pose triggers
+- Low-latency streaming from cameras for feedback/control
+
+## Data types / Formats
+- Video streams; DLC model files; live inference configs
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux
+- Interfaces: Python SDK and GUI companion; camera integrations
+
 ## Links
 - Docs: https://deeplabcut.github.io/DeepLabCut/docs/deeplabcutlive.html
 - Source: https://github.com/DeepLabCut/DeepLabCut-live

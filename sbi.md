@@ -7,6 +7,17 @@
 ## Overview
 Python package for amortized and sequential simulation-based inference over simulator parameters given observed data.
 
+## Typical use-cases
+- Neural posterior/likelihood estimation (NPE/NLE/NRE) for simulator parameters
+- Sequential inference focused on specific observations
+
+## Data types / Formats
+- NumPy/PyTorch tensors; simulator-defined inputs/outputs
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux
+- Interfaces: Python API; tutorials and examples
+
 ## Links
 - Docs: https://sbi-dev.github.io/sbi/
 - Source: https://github.com/sbi-dev/sbi

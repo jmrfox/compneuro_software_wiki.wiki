@@ -8,7 +8,8 @@
  Software for reconstructing neurons from fluorescence microscope images, exporting to SWC.
 
  ## Typical use-cases
- - Manual/semi-automatic neuron tracing
+ - Manual/semi-automatic neuron tracing from fluorescence images
+ - Exporting SWC for downstream morphology analysis and visualization
 
  ## Data types / Formats
  - Image volumes; SWC export

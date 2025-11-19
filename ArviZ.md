@@ -7,6 +7,17 @@
 ## Overview
 Exploratory analysis of Bayesian models’ posteriors for PyMC, Pyro, NumPyro, and Stan.
 
+## Typical use-cases
+- Posterior diagnostics (R-hat, ESS), summary tables, trace plots, PPCs
+- Model comparison (LOO, WAIC) and visualization
+
+## Data types / Formats
+- InferenceData (xarray-based); adapters from PyMC, Pyro, NumPyro, Stan
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux
+- Interfaces: Python API; integrates with Jupyter and plotting backends
+
 ## Links
 - Website: https://python.arviz.org/
 - Source: https://github.com/arviz-devs/arviz

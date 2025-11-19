@@ -7,6 +7,16 @@
 ## Overview
 Python library to read/write Neuroglancer precomputed datasets in cloud/object storage.
 
+## Typical use-cases
+- Programmatic access to large volumes; chunked read/write; pipeline integration
+
+## Data types / Formats
+- Neuroglancer precomputed format
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux
+- Interfaces: Python API; GCS/S3/Azure backends
+
 ## Links
 - Source: https://github.com/seung-lab/cloud-volume
 

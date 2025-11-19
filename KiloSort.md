@@ -7,6 +7,17 @@
 ## Overview
 High-throughput spike sorter implemented in MATLAB with GPU acceleration.
 
+## Typical use-cases
+- Sort high-channel-count extracellular ephys data with GPU speedups
+- Use with probe formats (e.g., Neuropixels) and post-process with Phy
+
+## Data types / Formats
+- Binary ephys recordings; probe geometry files; outputs for Phy
+
+## Platforms / Interfaces
+- OS: Windows, macOS, Linux (MATLAB required)
+- Interfaces: MATLAB scripts; GPU (CUDA) acceleration recommended
+
 ## Links
 - Source: https://github.com/MouseLand/Kilosort
 
