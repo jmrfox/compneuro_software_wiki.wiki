@@ -1,6 +1,6 @@
 # Brian2
 
-- **Status**: Maintained/stable 🟩
+- **Status**: Actively maintained; Python-first simulator with ongoing updates.
 - **Last checked**: 2025-11-18
 - **Evidence**: [Website](https://brian2.readthedocs.io/), [GitHub](https://github.com/brian-team/brian2)
 

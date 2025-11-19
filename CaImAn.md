@@ -1,6 +1,6 @@
 # CaImAn
 
-- **Status**: Maintained/stable 🟩
+- **Status**: Actively maintained library for calcium imaging analysis.
 - **Last checked**: 2025-11-18
 - **Evidence**: [Docs](https://caiman.readthedocs.io/), [GitHub](https://github.com/flatironinstitute/CaImAn)
 

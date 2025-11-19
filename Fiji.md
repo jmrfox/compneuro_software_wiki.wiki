@@ -1,6 +1,6 @@
 # Fiji
 
-- **Status**: Maintained/stable 🟩
+- **Status**: Long-running ImageJ distribution with active maintenance via ecosystem.
 - **Last checked**: 2025-11-18
 - **Evidence**: [Website](https://imagej.net/software/fiji/), [GitHub](https://github.com/fiji)
 

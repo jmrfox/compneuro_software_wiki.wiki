@@ -1,6 +1,6 @@
 # f3d
 
- - **Status**: Active development 
+ - **Status**: Actively developed; frequent updates in recent releases.
  - **Last checked**: 2025-11-18
  - **Evidence**: [Website](https://f3d.app/), [GitHub](https://github.com/f3d-app/f3d)
 

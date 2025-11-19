@@ -1,6 +1,6 @@
 # NEST
 
-- **Status**: Maintained/stable 🟩
+- **Status**: Actively maintained; stable releases and Python/C++ APIs.
 - **Last checked**: 2025-11-18
 - **Evidence**: [Website](https://nest-simulator.org/), [GitHub](https://github.com/nest/nest-simulator)
 

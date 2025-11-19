@@ -1,6 +1,6 @@
 # neuTube
 
- - **Status**: Sporadic 
+ - **Status**: Updates appear occasional; see website for details.
  - **Last checked**: 2025-11-18
  - **Evidence**: [Website](https://neutracing.com/)
 

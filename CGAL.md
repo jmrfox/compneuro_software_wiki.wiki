@@ -2,7 +2,7 @@ CGAL is the Computational Geometry Algorithms Library.
 
 # CGAL
 
- - **Status**: Maintained/stable 
+ - **Status**: Stable library with ongoing updates; see evidence links.
  - **Last checked**: 2025-11-18
  - **Evidence**: [Website](https://www.cgal.org/), [GitHub](https://github.com/CGAL/cgal)
 

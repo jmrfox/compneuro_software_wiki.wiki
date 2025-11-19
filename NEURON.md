@@ -1,6 +1,6 @@
 # NEURON
 
-- **Status**: Maintained/stable 🟩
+- **Status**: Actively maintained with regular releases; Python and HOC interfaces.
 - **Last checked**: 2025-11-18
 - **Evidence**: [Website](https://neuron.yale.edu/neuron/), [GitHub](https://github.com/neuronsimulator/nrn)
 

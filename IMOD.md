@@ -1,6 +1,6 @@
 # IMOD
 
- - **Status**: Maintained/stable 🟩
+ - **Status**: Actively maintained for tomography workflows.
  - **Last checked**: 2025-11-18
  - **Evidence**: [Website](https://bio3d.colorado.edu/imod/)
 

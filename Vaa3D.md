@@ -1,6 +1,6 @@
 # Vaa3D
 
- - **Status**: Maintained/stable 
+ - **Status**: Actively maintained; updates and community resources available.
  - **Last checked**: 2025-11-18
  - **Evidence**: [Website](https://home.penglab.com/proj/vaa3d/home/index.html)
 

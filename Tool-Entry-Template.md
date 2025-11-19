@@ -1,6 +1,6 @@
 # Tool Name
 
-- **Status**: <Active development | Maintained/stable | Sporadic | Inactive/archived | Deprecated>
+- **Status**: Short free-text note on current activity/maintenance
 - **Last checked**: YYYY-MM-DD
 - **Evidence**: [releases](#), [commits](#)
 

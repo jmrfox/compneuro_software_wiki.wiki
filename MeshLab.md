@@ -1,8 +1,8 @@
 # MeshLab
 
- - **Status**: Maintained/stable 
- - **Last checked**: 2025-11-18
- - **Evidence**: [Website](https://www.meshlab.net/), [GitHub](https://github.com/cnr-isti-vclab/meshlab)
+  - **Status**: Stable and maintained; releases available in recent years.
+  - **Last checked**: 2025-11-18
+  - **Evidence**: [Website](https://www.meshlab.net/), [GitHub](https://github.com/cnr-isti-vclab/meshlab)
 
 ## Overview
 Open-source system for processing and editing 3D triangular meshes. Common operations include cleaning, repair, simplification/decimation, remeshing, alignment, measurement, color/texture processing, and format conversion.

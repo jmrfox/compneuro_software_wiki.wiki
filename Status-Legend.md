@@ -1,21 +1,14 @@
-# Maintenance Status Legend
+# Maintenance Status Guidance
 
-Use these labels to indicate project activity and maintenance. Pick the best fit and include a "Last checked" date.
-
-- **Active development**: Frequent commits/releases in the last 6–12 months. Maintainers responsive.
-- **Maintained/stable**: Infrequent commits but issues addressed, stable feature set.
-- **Sporadic**: Occasional updates, unclear roadmap, slow issue response.
-- **Inactive/archived**: No commits in 12–24+ months or archived repository.
-- **Deprecated**: Officially superseded or sunset by authors.
-
-Suggested badge style (text + emoji):
-- Active development ✅
-- Maintained/stable 🟩
-- Sporadic 🟨
-- Inactive/archived 🟥
-- Deprecated ⚠️
+Use a short free-text note to describe the current state of the software.
 
 Include fields on each tool page:
-- Status: one of the above
+- Status: 1–2 sentences describing activity/maintenance
 - Last checked: YYYY-MM-DD
-- Evidence: link(s) to releases/commits/issues
+- Evidence: link(s) to releases/commits/issues or official statements
+
+Examples of concise status notes:
+- "Active development as of 2025; regular releases in the last year."
+- "Stable but low activity; issues addressed occasionally."
+- "Last significant update in 2023; maintainers minimally active."
+- "Archived by authors in 2022; consider alternatives."

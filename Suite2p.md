@@ -1,6 +1,6 @@
 # Suite2p
 
-- **Status**: Maintained/stable 🟩
+- **Status**: Actively maintained; widely used in calcium imaging pipelines.
 - **Last checked**: 2025-11-18
 - **Evidence**: [Docs](https://suite2p.readthedocs.io/), [GitHub](https://github.com/MouseLand/suite2p)
 
